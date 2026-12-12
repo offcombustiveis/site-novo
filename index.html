@@ -13,7 +13,7 @@ a{color:#111;text-decoration:none}a:hover{color:#3A3A3A}
 @media (max-width:700px){.hero{background-image:linear-gradient(180deg,rgba(12,12,12,.75),rgba(12,12,12,.9)),url(img/caminhao-abertura.jpg);background-size:cover,cover;background-position:center,30% top}}
 </style>
 <style>
-html{scroll-behavior:smooth}img{max-width:100%}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}img{max-width:100%}
 @media (max-width:700px){h1{font-size:40px!important;line-height:1.05!important}h2{font-size:30px!important}nav{display:none!important}header img{height:96px!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
@@ -30,17 +30,30 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <p style="margin:0 0 20px;font-size:13px;font-weight:600;letter-spacing:2px;color:#E2B53E">DIESEL S10 · ARLA 32 · FROTAS</p>
 <h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:64px;line-height:1.02;letter-spacing:-2px;font-weight:700;color:#FFFFFF">O melhor preço de diesel em cada trajeto da sua frota.</h1>
 <p style="margin:28px 0 0;font-size:19px;line-height:1.55;color:#E4DFD3;max-width:540px">A OFF negocia e monitora preços posto a posto, todos os dias. No roteirizador, sua equipe vê os postos parceiros do caminho em ordem de preço.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px"><a href="#contato" style="padding:16px 26px;border-radius:12px;background:#E2B53E;color:#111;font-weight:700;font-size:16px">Quero reduzir meu custo</a><a href="#rota" style="padding:16px 26px;border-radius:12px;border:1px solid rgba(244,241,234,.6);color:#F4F1EA;font-weight:500;font-size:16px">Ver o roteirizador</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px"><a href="#proposta" style="padding:16px 26px;border-radius:12px;background:#E2B53E;color:#111;font-weight:700;font-size:16px">Quero reduzir meu custo</a><a href="#rota" style="padding:16px 26px;border-radius:12px;border:1px solid rgba(244,241,234,.6);color:#F4F1EA;font-weight:500;font-size:16px">Ver o roteirizador</a></div>
 </div>
-<div style="flex:1 1 380px;min-width:0;max-width:440px;background:#F4F1EA;color:#111;border-radius:20px;padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.4)">
-<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px">Ponta Grossa/PR → Cuiabá/MT</span><span style="font-size:13px;color:#5A564D">1.470 km</span></div>
-<p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:1px;color:#5A564D">PARCEIROS NO TRAJETO · ORDEM DE PREÇO</p>
-<div style="display:flex;flex-direction:column;gap:8px">
-<div style="display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;background:#E2B53E"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">1º</span><div style="flex:1"><div style="font-weight:600;font-size:17px">Santo Estevão/BA</div></div><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px">R$ 5,49</span></div>
-<div style="display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;background:#FFFFFF;border:1px solid #E2DDD1"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#6A665D">2º</span><div style="flex:1"><div style="font-weight:600;font-size:17px">Milagres/BA</div></div><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px">R$ 5,59</span></div>
-<div style="display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;background:#FFFFFF;border:1px solid #E2DDD1"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#6A665D">3º</span><div style="flex:1"><div style="font-weight:600;font-size:17px">Tucano/BA</div></div><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px">R$ 5,59</span></div>
+<div style="flex:1 1 380px;min-width:0;max-width:440px;display:flex;flex-direction:column;gap:14px">
+<form id="proposta" style="background:#F4F1EA;color:#111;border-radius:20px;padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.4)">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">Peça uma proposta</div>
+<p style="margin:2px 0 12px;font-size:14px;color:#5A564D">Fale direto com a OFF no WhatsApp.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<label><span style="display:block;font-size:13px;font-weight:600;margin:0 0 4px;color:#3A372F">Seu nome</span><input name="nome" required autocomplete="name" style="width:100%;padding:10px 12px;border:1px solid #D8D2C4;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#111"></label>
+<label><span style="display:block;font-size:13px;font-weight:600;margin:0 0 4px;color:#3A372F">Empresa</span><input name="empresa" required autocomplete="organization" style="width:100%;padding:10px 12px;border:1px solid #D8D2C4;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#111"></label>
+<label><span style="display:block;font-size:13px;font-weight:600;margin:0 0 4px;color:#3A372F">Nº de caminhões</span><input name="frota" type="number" min="1" inputmode="numeric" required style="width:100%;padding:10px 12px;border:1px solid #D8D2C4;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#111"></label>
+<label><span style="display:block;font-size:13px;font-weight:600;margin:0 0 4px;color:#3A372F">Seu WhatsApp</span><input name="fone" type="tel" required autocomplete="tel" placeholder="DDD + número" style="width:100%;padding:10px 12px;border:1px solid #D8D2C4;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#111"></label>
 </div>
-<p style="margin:12px 0 0;font-size:12px;color:#5A564D">Cidades, estados e valores meramente ilustrativos.</p>
+<button type="submit" style="margin-top:14px;width:100%;padding:14px;border:0;border-radius:10px;background:#E2B53E;color:#111;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Quero reduzir meu custo</button>
+</form>
+<div style="background:rgba(17,17,17,.82);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px 18px 14px;backdrop-filter:blur(6px)">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px"><span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;color:#E2B53E">Mercado do diesel</span><span style="font-size:12px;color:#BDB8AC">fechamento de 10/12/2026</span></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<div style="padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)"><div style="font-size:12px;color:#BDB8AC">Petróleo Brent</div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#F4F1EA;margin-top:2px">US$ 89,62</div><div style="font-size:12px;color:#BDB8AC;margin-top:2px">por barril</div></div>
+<div style="padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)"><div style="font-size:12px;color:#BDB8AC">Dólar</div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#F4F1EA;margin-top:2px">R$ 5,7728</div><div style="font-size:12px;color:#BDB8AC;margin-top:2px">comercial</div></div>
+<div style="padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)"><div style="font-size:12px;color:#BDB8AC">Defasagem Petrobras</div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#F4F1EA;margin-top:2px">−R$ 2,04/L</div><div style="font-size:12px;color:#BDB8AC;margin-top:2px">R$ 0,13 menor que ontem</div></div>
+<div style="padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)"><div style="font-size:12px;color:#BDB8AC">Diesel S10 na bomba</div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#F4F1EA;margin-top:2px">R$ 7,19</div><div style="font-size:12px;color:#BDB8AC;margin-top:2px">média ANP, 29/11 a 05/12</div></div>
+</div>
+<p style="margin:10px 0 0;font-size:11px;color:#8E897E">Fontes: investing.com, ABICOM e ANP.</p>
+</div>
 </div>
 </div>
 </section>
@@ -102,4 +115,10 @@ html{scroll-behavior:smooth}img{max-width:100%}
 </footer>
 </div>
 
+<script>
+{const f=document.getElementById('proposta');
+f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);
+const t=`Olá! Sou ${d.get('nome')}, da ${d.get('empresa')}. Temos ${d.get('frota')} caminhões e quero uma proposta da OFF Combustíveis. Meu WhatsApp: ${d.get('fone')}.`;
+location.href='https://wa.me/5542998360330?text='+encodeURIComponent(t);});}
+</script>
 </body></html>

@@ -1,0 +1,8 @@
+{
+  "atualizado": "10/12/2026",
+  "dolar": {"valor": 5.7728, "nota": "fechamento de 10/12/2026"},
+  "defasagem": {"valor": -2.04, "nota": "R$ 0,13 menor que no dia anterior", "fonte": "ABICOM"},
+  "ppi": {"valor": 5.18, "nota": "Itaqui, 10/12/2026", "fonte": "ABICOM"},
+  "biodiesel": {"valor": 5.79, "nota": "ANP, sem ICMS", "fonte": "ANP"},
+  "diesel_anp": {"valor": 7.19, "nota": "média ANP, 29/11 a 05/12", "fonte": "ANP"}
+}

@@ -1,23 +1,23 @@
 {
- "atualizado": "14/12/2026",
+ "atualizado": "26/12/2026",
  "defasagem": {
-  "valor": -2.03,
-  "nota": "fechamento de 11/12 · ABICOM",
+  "valor": -2.02,
+  "nota": "relatório de 23/12 · ABICOM",
   "fonte": "ABICOM"
  },
  "biodiesel": {
   "valor": 5.88,
-  "nota": "ANP, semana 30/11 a 06/12, sem ICMS",
+  "nota": "ANP, semana encerrada em 13/12, sem ICMS",
   "fonte": "ANP"
  },
  "diesel_anp": {
-  "valor": 7.11,
-  "nota": "média ANP, 06 a 12/12 (−1,11%)",
+  "valor": 7.05,
+  "nota": "média ANP, 13 a 19/12 (−0,84%)",
   "fonte": "ANP"
  },
  "acelen": {
-  "valor": "Sem alterações",
-  "nota": "em 10/12 · R$ 3,66/L (Candeias/BA)",
+  "valor": "Redução",
+  "nota": "em 23/12 · −R$ 0,0351/L no diesel S10",
   "fonte": "Acelen"
  }
 }

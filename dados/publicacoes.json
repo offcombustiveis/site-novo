@@ -1,10 +1,28 @@
 {
- "atualizado": "28/12/2026",
- "resumo": {"url": "https://www.instagram.com/reel/DhWci0bB4Ab/", "data": "24/12/2026"},
- "tabela_anp": {"url": "https://www.instagram.com/reel/DhGmctHIZRS/", "data": "18/12/2026"},
+ "atualizado": "29/12/2026",
+ "resumo": {
+  "url": "https://www.instagram.com/reel/Dhguuz3BEwe/",
+  "data": "28/12/2026"
+ },
+ "tabela_anp": {
+  "url": "https://www.instagram.com/reel/DhGmctHIZRS/",
+  "data": "18/12/2026"
+ },
  "ultimas": [
-  {"url": "https://www.instagram.com/reel/DhgbaDeB-3t/", "data": "28/12/2026", "titulo": "EUA atacam o regime cubano: o que pouca gente contou"},
-  {"url": "https://www.instagram.com/reel/DhfzY58iO1z/", "data": "28/12/2026", "titulo": "EUA atacam Cuba hoje, 28/12"},
-  {"url": "https://www.instagram.com/reel/DhdHRAVIvcw/", "data": "27/12/2026", "titulo": "Mais aumento de imposto nos combustíveis a partir de 1º/02/2027"}
+  {
+   "url": "https://www.instagram.com/reel/DhgbaDeB-3t/",
+   "data": "28/12/2026",
+   "titulo": "EUA atacam o regime cubano: o que pouca gente contou"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhdHRAVIvcw/",
+   "data": "27/12/2026",
+   "titulo": "Mais aumento de imposto nos combustíveis a partir de 1º/02/2027"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhaghA2o6dE/",
+   "data": "26/12/2026",
+   "titulo": "Imposto sobre exportação de petróleo bruto prorrogado por 60 dias"
+  }
  ]
 }

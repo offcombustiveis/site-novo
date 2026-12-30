@@ -1,18 +1,18 @@
 {
- "atualizado": "29/12/2026",
+ "atualizado": "30/12/2026",
  "defasagem": {
-  "valor": -1.9,
-  "nota": "fechamento de 28/12 · ABICOM",
+  "valor": -1.71,
+  "nota": "relatório de 30/12 · ABICOM",
   "fonte": "ABICOM"
  },
  "biodiesel": {
-  "valor": 5.88,
-  "nota": "ANP, semana encerrada em 13/12, sem ICMS",
+  "valor": 5.86,
+  "nota": "ANP, semana encerrada em 20/12, sem ICMS",
   "fonte": "ANP"
  },
  "diesel_anp": {
-  "valor": 7.05,
-  "nota": "média ANP, 13 a 19/12 (−0,84%)",
+  "valor": 6.98,
+  "nota": "média ANP, 20 a 26/12 (−0,99%)",
   "fonte": "ANP"
  },
  "acelen": {

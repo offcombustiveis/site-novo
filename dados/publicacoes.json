@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026",
+ "atualizado": "01/01/2027",
  "resumo": {
   "url": "https://www.instagram.com/reel/DhluORXI3-k/",
   "data": "30/12/2026"
@@ -10,6 +10,11 @@
  },
  "ultimas": [
   {
+   "url": "https://www.instagram.com/reel/DhnPKZ6ovQq/",
+   "data": "31/12/2026",
+   "titulo": "Parte do imposto da gasolina volta amanhã"
+  },
+  {
    "url": "https://www.instagram.com/reel/DhgbaDeB-3t/",
    "data": "28/12/2026",
    "titulo": "EUA atacam o regime cubano: o que pouca gente contou"
@@ -18,11 +23,6 @@
    "url": "https://www.instagram.com/reel/DhdHRAVIvcw/",
    "data": "27/12/2026",
    "titulo": "Mais aumento de imposto nos combustíveis a partir de 1º/02/2027"
-  },
-  {
-   "url": "https://www.instagram.com/reel/DhaghA2o6dE/",
-   "data": "26/12/2026",
-   "titulo": "Imposto sobre exportação de petróleo bruto prorrogado por 60 dias"
   }
  ]
 }
